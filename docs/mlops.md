@@ -274,7 +274,7 @@
 
 - **(2026)** [==AI Courses, NVIDIA DLI/Academy and Alternatives Hub==](elearning.md#ai-courses) 🌟 - Complete Nubenetes guide comparing current 2026 NVIDIA DLI/Academy/NVDLI courses (with EUR/USD pricing and retired-course audit) against Hugging Face, Anthropic Academy, Microsoft, DeepLearning.AI, Google, and fast.ai.
 - **(2026)** [Practical Deep Learning for Coders (fast.ai)](https://course.fast.ai) 🌟 - **Free (`$0` / `€0.00`)**. Industry-renowned code-first PyTorch deep learning curriculum covering vision, tabular, NLP, and stable diffusion from scratch.
-- **(2026)** [DeepLearning.AI Courses Portal](https://www.deeplearning.ai/courses/) 🌟 - **Free video audit (`$0` / `€0.00`)**; Pro membership **`$30/mo` (~`€27.60/mo`)** or **`$25/mo` billed `$300/yr` (~`€276.00/yr`)** for interactive graded labs and certificates.
+- **(2026)** [DeepLearning.AI Courses Portal](https://www.deeplearning.ai/courses) 🌟 - **Free video audit (`$0` / `€0.00`)**; Pro membership **`$30/mo` (~`€27.60/mo`)** or **`$25/mo` billed `$300/yr` (~`€276.00/yr`)** for interactive graded labs and certificates.
 
 - [==dair-ai/ML-Course-Notes: ML Course Notes== 🌟](https://github.com/dair-ai/ML-Course-Notes) 🎓 Sharing course notes on all topics related to machine learning, NLP, and AI.
 
