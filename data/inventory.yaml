@@ -238637,23 +238637,36 @@ https://github.com/micro/go-micro:
   momentum_score: 93.5
 https://github.com/microsoft/ARI:
   title: "github.com/microsoft/ARI: Azure Resource Inventory \U0001F31F\U0001F31F\U0001F31F"
-  description: ''
-  year: '2024'
+  description: High-value MIT-licensed PowerShell 7.0+ engine from Microsoft (1,749
+    stars) for read-only, zero-agent discovery across Azure Tenants, Management Groups,
+    Subscriptions, and Resource Groups. Generates multi-tab interactive Excel workbooks
+    (ImportExcel) with Azure Security Center, Policy, Advisor, Tags, VM quotas, and
+    Cost Management data, plus interactive Draw.io architecture diagrams (Network
+    Topology with peering/hover metadata, Organization, and Resources views). Ideal
+    for brownfield onboarding, M&A tenant handovers, FinOps/security audits, and scheduled
+    Azure Automation governance.
+  year: '2026'
   stars: 5
-  ai_summary: An open-source analysis engine from Microsoft that sweeps target cloud
-    subscriptions to render Excel inventories of deployed cloud components.
-  language: PowerShell
-  resource_type: GitHub Repository
-  complexity: Advanced
+  ai_summary: High-value MIT-licensed PowerShell 7.0+ engine from Microsoft (1,749
+    stars) for read-only, zero-agent discovery across Azure Tenants, Management Groups,
+    Subscriptions, and Resource Groups. Generates multi-tab interactive Excel workbooks
+    (ImportExcel) with Azure Security Center, Policy, Advisor, Tags, VM quotas, and
+    Cost Management data, plus interactive Draw.io architecture diagrams (Network
+    Topology with peering/hover metadata, Organization, and Resources views). Ideal
+    for brownfield onboarding, M&A tenant handovers, FinOps/security audits, and scheduled
+    Azure Automation governance.
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
   is_microservice: false
   status: online
   addition_method: manual
   content_hash: c440e8f65441bac17e7077ed37d8b715cc3da6af28c8ea12bba07094f0ad86b0
   health_score: 100.0
-  last_checked: 1779032732
-  needs_ai_refresh: true
+  last_checked: 1795639591
+  needs_ai_refresh: false
   discovered_at: '2026-06-02T12:31:49Z'
-  last_ai_eval: null
+  last_ai_eval: '2026-11-25T20:46:31Z'
   company: null
   geo_region: null
   hierarchy:
@@ -238665,12 +238678,14 @@ https://github.com/microsoft/ARI:
   - '[DE FACTO STANDARD]'
   v1_locations:
   - docs/azure.md
+  - docs/cloud-asset-inventory.md
   v2_locations:
   - azure.md
+  - cloud-asset-inventory.md
   youtube_mosaic: {}
   gh_license: MIT
-  gh_pushed: '2026-10-28'
-  gh_stars: 1724
+  gh_pushed: '2026-11-23T13:53:47Z'
+  gh_stars: 1749
   gh_open_issues_30d: 9
   gh_open_prs_30d: 0
   gh_community_health: low
